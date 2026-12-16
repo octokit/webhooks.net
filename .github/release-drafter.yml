@@ -6,7 +6,7 @@
 # See https://github.com/release-drafter/release-drafter
 name-template: 'v$RESOLVED_VERSION'
 tag-template: 'v$RESOLVED_VERSION'
-change-template: '- $TITLE by @$AUTHOR (#$NUMBER)'
+change-template: '- $CHANGE_TITLE by @$CHANGE_AUTHOR ($CHANGE_REFERENCE)'
 no-changes-template: '- No changes'
 categories:
   - title: '📚 Documentation'
